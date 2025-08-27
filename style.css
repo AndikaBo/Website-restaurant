@@ -1,0 +1,188 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 5%;
+    background-color: #ff9900;
+}
+
+.navbar-nav {
+    font-weight: 700;
+}
+
+
+
+.navbar-brand span {
+    color: rgba(90, 31, 31, 0.899);
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: #171616; 
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #f6ff0080; 
+}
+
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ff9800;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+
+#menu {
+  background-color: #18171762;
+}
+
+.section-home {
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(rgba(162, 110, 27, 0.6), rgba(150, 52, 23, 0.6)),
+              url('bg-sushi.jpg') center/cover no-repeat;
+    min-height: 100dvh;
+}
+
+.section-home_image {
+  max-width: 400px; 
+  width: 100%;      
+  height: auto;     
+}
+
+@media (max-width: 767px) {
+  .section-home_image {
+    max-width: 300px;
+    margin-top: 20px;
+  }
+}
+
+.section-home_title {
+    font-size: 45px;
+}
+
+.section-home_title span {
+    color: orange;
+}
+
+/* Tombol Utama */
+.section-home-buttons .btn {
+  transition: all 0.3s ease-in-out;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 50px;
+}
+
+/* Explore Menu (tombol kuning) */
+.section-home-buttons .btn-warning {
+  background: linear-gradient(45deg, #ffb300, #ff8c00);
+  border: none;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.5);
+}
+
+.section-home-buttons .btn-warning:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 193, 7, 0.7);
+  background: linear-gradient(45deg, #ff9d00, #ff6f00);
+}
+
+/* Learn More (tombol outline hitam) */
+.section-home-buttons .btn-outline-dark {
+  border: 2px solid #333;
+  color: #333;
+  background: transparent;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.section-home-buttons .btn-outline-dark:hover {
+  background: #333;
+  color: #fff;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+
+#menu{
+  background-color: white;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;               
+  overflow: hidden;                 
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+
+.card-img-top {
+  height: 220px;                     
+  object-fit: cover;                 
+  transition: transform 0.4s ease;  
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.08);          
+}
+
+
+.card-body {
+  text-align: center;
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.card-text small {
+  font-weight: bold;
+  color: #ff5722;                   
+}
+
+.container-menu{
+  background-color: #1c1c1c;
+}
+
+.text-menu{
+  color: orange;
+}
+.text-menu span{
+  color: rgba(90, 31, 31, 0.899);
+}
+
+.footer {
+  background: linear-gradient(135deg, #ff9800, #e65100);
+  color: white;
+}
+.footer a {
+  font-size: 1.3rem;
+  transition: color 0.3s ease;
+}
+.footer a:hover { color: #ffe082; }
